@@ -52,7 +52,7 @@
       <div class="experience"><div class="kicker">Cross-functional experience</div><h3>Business, People & Process</h3><p>Across different environments, developed a practical understanding of how teams, customer journeys, operational workflows and commercial priorities connect.</p></div>
     </div></div></section>
     <section id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">04 / Selected work</div><h2>Projects & applied thinking.</h2></div><p>Here are a few examples of how I like to work through a challenge — from understanding the problem and shaping an approach to building something practical. Detailed evidence and outcomes will be added as the portfolio evolves.</p></div><div class="project-grid">
-      <article class="project"><div class="project-top"><span>Business intelligence · Power BI</span></div><div class="project-body"><h3>Operational Intelligence Dashboard</h3><p>Designed an operational reporting solution that brought together multiple Excel workbooks, structured data preparation through Power Query and Power BI visualisation. The work involved standardised inputs, spreadsheet safeguards, formulas and VBA-enabled processes, transforming distributed operational data into a consolidated intelligence view.</p><div class="tags"><span class="tag">Excel</span><span class="tag">VBA</span><span class="tag">Power Query</span><span class="tag">Power BI</span><span class="tag">Operational intelligence</span></div></div></article>
+      <article class="project project-clickable" data-project="operational-intelligence" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open Operational Intelligence Dashboard project overview"><div class="project-top"><span>Business intelligence · Operations transformation</span></div><div class="project-body"><h3>Operational Intelligence Dashboard</h3><p>Built a governed operational data-to-insight workflow: strengthened the pre-approved Time & Motion collection workbook, consolidated performance-impacting variables in a master workbook, and connected structured data pipelines to Power BI so FLMs and SDLs can understand operational performance in minutes.</p><div class="tags"><span class="tag">Excel · VBA</span><span class="tag">Data governance</span><span class="tag">Power Query</span><span class="tag">Power BI</span></div><p class="project-open-hint">View project overview <span aria-hidden="true">↗</span></p></div></article>
       <article class="project project-clickable" data-project="home-insurance" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open Home Insurance Premium Analysis project overview"><div class="project-top"><span>Data analytics · Python · Insurance</span></div><div class="project-body"><h3>Home Insurance Premium Analysis</h3><p>Explore how policy, property, customer and payment characteristics relate to observed annual gross premiums in a synthetic home-insurance dataset. Open the project overview for the work completed, methodology and GitHub repository.</p><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">EDA</span><span class="tag">CRISP-DM</span></div><p class="project-open-hint">View project overview <span aria-hidden="true">↗</span></p></div></article>
       <article class="project project-clickable" data-project="gann-forecast" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open Price forecasting model project overview"><div class="project-top"><span>Quantitative research · Commodities</span></div><div class="project-body"><h3>Price forecasting model</h3><p>A silver-market research model using a swing-low anchor, Gann range divisions, angle assumptions and time-cycle mapping to identify potential reaction zones and dates. Open the overview to explore the framework and its current limitations.</p><div class="tags"><span class="tag">Silver</span><span class="tag">Gann methodologies</span><span class="tag">Price & time</span><span class="tag">Market cycles</span></div><p class="project-open-hint">View project overview <span aria-hidden="true">↗</span></p></div></article>
       <article class="project project-clickable" data-project="process-improvement" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open Process Mapping and Improvement project overview"><div class="project-top"><span>Process excellence · Operations</span></div><div class="project-body"><h3>Process Mapping & Improvement</h3><p>Mapped the end-to-end ADA accommodation lifecycle through cross-functional swimlanes and a Lean Six Sigma Green Belt Value Stream Map. Used the current-state view to identify improvement opportunities and simplify process navigation.</p><div class="tags"><span class="tag">Swimlane mapping</span><span class="tag">Green Belt</span><span class="tag">VSM</span><span class="tag">Process improvement</span></div><p class="project-open-hint">View project overview <span aria-hidden="true">↗</span></p></div></article>
@@ -78,6 +78,53 @@
 
 
  
+
+
+  <div class="modal-backdrop" id="operationalIntelligenceModal" aria-hidden="true">
+    <section class="project-modal" role="dialog" aria-modal="true" aria-labelledby="operationalIntelligenceTitle">
+      <button class="modal-close" type="button" aria-label="Close project overview">×</button>
+      <div class="eyebrow">Selected project / Operational transformation & BI</div>
+      <h2 id="operationalIntelligenceTitle">Operational Intelligence Dashboard</h2>
+      <p>An operational intelligence solution designed to move reporting beyond disconnected spreadsheets. The project strengthens data capture at source, brings performance-impacting information into a structured master view, and connects the data pipeline to a Power BI dashboard for faster management visibility and more informed operational decisions.</p>
+      <div class="modal-meta"><span>Excel & VBA</span><span>Data governance</span><span>Power Query</span><span>Power BI</span><span>Management intelligence</span></div>
+      <h3>1. Strengthening the Time & Motion data collection process</h3>
+      <p>Started with the existing pre-approved Time & Motion (T&M) data-collection workbook and improved its structure rather than replacing the established process. Added protective layers, validation rules, controlled input areas, formulas and VBA/macros to make the workbook more robust and reduce opportunities for unsupported or fabricated entries.</p>
+      <ul>
+        <li>Improved the structure and usability of the approved collection file.</li>
+        <li>Introduced safeguards and validation to encourage accurate, consistent data entry and discourage unauthorised changes or unreliable inputs.</li>
+        <li>Used VBA and macros to support controlled data capture and protect key parts of the workbook.</li>
+        <li>Made data governance part of the collection process itself, so reporting quality is supported by better input discipline at source.</li>
+      </ul>
+      <h3>2. Creating a master operational performance workbook</h3>
+      <p>Built a master workbook to bring together the variables that influence operational performance, moving beyond time utilisation as a standalone measure. The consolidated view includes:</p>
+      <ul>
+        <li><strong>Quality:</strong> quality performance and defects.</li>
+        <li><strong>Escalations:</strong> case and operational escalations.</li>
+        <li><strong>Feedback:</strong> employee, customer or stakeholder feedback inputs where captured.</li>
+        <li><strong>Transport defects:</strong> transport-related issues affecting operations.</li>
+        <li><strong>IT tickets:</strong> technology issues and support requests.</li>
+        <li><strong>Time & Motion:</strong> time utilisation and activity-level operational data.</li>
+      </ul>
+      <p>The intent was to view performance in context: not simply how time is spent, but what other operational signals may be influencing productivity, service delivery and the employee experience.</p>
+      <h3>3. Building the data pipeline with Power Query</h3>
+      <p>Structured a folder-based collection of approximately <strong>20 Excel workbooks</strong> and used Power Query to ingest, standardise, transform and consolidate the distributed data into a dataset suitable for reporting. This reduced reliance on manually combining separate files and created a repeatable preparation layer between source workbooks and the dashboard.</p>
+      <h3>4. Connecting the data to Power BI</h3>
+      <p>Connected the transformed dataset to Power BI and developed an operational intelligence dashboard that brings the key performance variables into a consolidated management view. The objective is to help Front Line Managers (FLMs) and Service Delivery Leaders (SDLs) understand the broader operational picture in minutes, identify areas that need attention and use evidence to guide follow-up and decisions.</p>
+      <h3>5. What the solution changes</h3>
+      <ul>
+        <li><strong>From fragmented inputs to a connected view:</strong> information previously held across separate operational files can be reviewed together.</li>
+        <li><strong>From reporting-only controls to data governance at source:</strong> safeguards and validation in the T&M workbook improve the discipline and reliability of data collection.</li>
+        <li><strong>From isolated productivity metrics to contextual performance:</strong> time utilisation can be considered alongside quality, escalations, feedback, transport defects and IT tickets.</li>
+        <li><strong>From manual collation to repeatable preparation:</strong> Power Query standardises and consolidates the workbook inputs before they reach Power BI.</li>
+        <li><strong>From delayed interpretation to faster management visibility:</strong> FLMs and SDLs have a single dashboard view to support operational conversations and decisions.</li>
+      </ul>
+      <h3>6. Potential next stage</h3>
+      <p>The architecture provides a foundation for extending operational intelligence across additional products and processes. With consistent definitions and governed data pipelines, the same approach could support a broader, cross-product view for service delivery leadership. This is a proposed evolution, not a claim that all product pipelines are already integrated.</p>
+      <h3>Project updates</h3>
+      <div class="modal-update"><strong>Current portfolio record · Data capture, consolidation and BI dashboard built</strong><p style="margin:6px 0 0">The current project includes the strengthened T&M workbook, master operational performance workbook, Power Query consolidation of approximately 20 workbooks and the connected Power BI dashboard. Further evidence, redacted screenshots, metric definitions and future cross-product extensions can be added as the solution evolves, subject to workplace confidentiality.</p></div>
+      <div class="modal-actions"><button class="btn secondary" type="button" disabled style="opacity:.65;cursor:not-allowed">Workplace project · No public repository</button><button class="btn secondary modal-dismiss" type="button">Back to portfolio</button></div>
+    </section>
+  </div>
 
   <div class="modal-backdrop" id="realEstateModal" aria-hidden="true">
     <section class="project-modal" role="dialog" aria-modal="true" aria-labelledby="realEstateTitle">
@@ -216,7 +263,7 @@
     menu.addEventListener('click',()=>links.classList.toggle('open'));
     links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
     const projectCards=[...document.querySelectorAll('[data-project]')];
-    const projectModalIds={'home-insurance':'homeInsuranceModal','gann-forecast':'gannForecastModal','process-improvement':'processImprovementModal','real-estate':'realEstateModal'};
+    const projectModalIds={'home-insurance':'homeInsuranceModal','gann-forecast':'gannForecastModal','process-improvement':'processImprovementModal','real-estate':'realEstateModal','operational-intelligence':'operationalIntelligenceModal'};
     const closeProjectModal=modal=>{modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';modal._trigger?.focus();};
     const openProjectModal=(card,modal)=>{modal._trigger=card;modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';modal.querySelector('.modal-close').focus();};
     projectCards.forEach(card=>{
