@@ -54,7 +54,7 @@
     <section id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">04 / Selected work</div><h2>Projects & applied thinking.</h2></div><p>Here are a few examples of how I like to work through a challenge — from understanding the problem and shaping an approach to building something practical. Detailed evidence and outcomes will be added as the portfolio evolves.</p></div><div class="project-grid">
       <article class="project"><div class="project-top"><span>Business intelligence · Power BI</span></div><div class="project-body"><h3>Operational Intelligence Dashboard</h3><p>Designed an operational reporting solution that brought together multiple Excel workbooks, structured data preparation through Power Query and Power BI visualisation. The work involved standardised inputs, spreadsheet safeguards, formulas and VBA-enabled processes, transforming distributed operational data into a consolidated intelligence view.</p><div class="tags"><span class="tag">Excel</span><span class="tag">VBA</span><span class="tag">Power Query</span><span class="tag">Power BI</span><span class="tag">Operational intelligence</span></div></div></article>
       <article class="project project-clickable" data-project="home-insurance" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open Home Insurance Premium Analysis project overview"><div class="project-top"><span>Data analytics · Python · Insurance</span></div><div class="project-body"><h3>Home Insurance Premium Analysis</h3><p>Explore how policy, property, customer and payment characteristics relate to observed annual gross premiums in a synthetic home-insurance dataset. Open the project overview for the work completed, methodology and GitHub repository.</p><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">EDA</span><span class="tag">CRISP-DM</span></div><p class="project-open-hint">View project overview <span aria-hidden="true">↗</span></p></div></article>
-      <article class="project"><div class="project-top"><span>Quantitative research · Commodities</span></div><div class="project-body"><h3>Silver Price Forecasting — Gann Methodologies</h3><p>Collaborated on a forecasting model exploring Gann-based methodologies to study silver price behaviour across six-month cycles. The project brought together market structure, time-cycle analysis and scenario-based forecasting to examine how a systematic framework could be applied to commodity research.</p><div class="tags"><span class="tag">Silver</span><span class="tag">Gann methodologies</span><span class="tag">Forecasting</span><span class="tag">Market cycles</span><span class="tag">Quantitative research</span></div></div></article>
+      <article class="project project-clickable" data-project="gann-forecast" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open Price forecasting model project overview"><div class="project-top"><span>Quantitative research · Commodities</span></div><div class="project-body"><h3>Price forecasting model</h3><p>A silver-market research model using a swing-low anchor, Gann range divisions, angle assumptions and time-cycle mapping to identify potential reaction zones and dates. Open the overview to explore the framework and its current limitations.</p><div class="tags"><span class="tag">Silver</span><span class="tag">Gann methodologies</span><span class="tag">Price & time</span><span class="tag">Market cycles</span></div><p class="project-open-hint">View project overview <span aria-hidden="true">↗</span></p></div></article>
       <article class="project"><div class="project-top"><span>Process excellence · Operations</span></div><div class="project-body"><h3>Process Mapping & Improvement</h3><p>Developed process maps, Value Stream Mapping, SOPs and supporting knowledge structures to improve process clarity, consistency and operational execution. Focused on documenting workflows, identifying hand-offs and creating reusable process guidance.</p><div class="tags"><span class="tag">Process mapping</span><span class="tag">VSM</span><span class="tag">SOP development</span><span class="tag">Continuous improvement</span></div></div></article>
       <article class="project"><div class="project-top"><span>Business development · Entrepreneurship</span></div><div class="project-body"><h3>Venture Building & Growth Systems</h3><p>Hands-on exposure to building and managing business initiatives across network marketing, real estate, education and community operations. Work included team development, customer acquisition, sales funnels, marketing, service delivery and operational coordination.</p><div class="tags"><span class="tag">Business development</span><span class="tag">Sales</span><span class="tag">Marketing</span><span class="tag">Team management</span></div></div></article>
     </div></div></section>
@@ -75,6 +75,34 @@
     <section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">Let's connect</div><h2>Have a business problem<br>worth solving?</h2><p>I'm interested in conversations around business transformation, operational intelligence, data analytics, AI-enabled workflows and collaborative projects.</p></div><a class="btn primary" href="mailto:YOUR_EMAIL@example.com?subject=Professional%20Enquiry">Get in touch ↗</a></div><p class="muted" style="font-size:11px;margin:14px 4px 0">Before publishing: replace the email placeholder and add your LinkedIn and GitHub profile links.</p></div></section>
   </main>
   <footer class="wrap footer"><div>© <span id="year"></span> Vidit Aggarwal</div><span>Business strategy · Transformation · Data & AI</span></footer>
+
+
+  <div class="modal-backdrop" id="gannForecastModal" aria-hidden="true">
+    <section class="project-modal" role="dialog" aria-modal="true" aria-labelledby="gannForecastTitle">
+      <button class="modal-close" type="button" aria-label="Close project overview">×</button>
+      <div class="eyebrow">Selected project / Quantitative research</div>
+      <h2 id="gannForecastTitle">Price forecasting model</h2>
+      <p>This research explored a Gann-inspired price-and-time framework for silver. The objective was to map potential price reaction areas from a defined swing-low anchor, then compare those levels with time-cycle dates on a daily chart.</p>
+      <div class="modal-meta"><span>Silver</span><span>Daily-chart framework</span><span>Gann range divisions</span><span>Price-time analysis</span></div>
+      <h3>1. Price anchor and working range</h3>
+      <p>The working anchor selected in the December 2025 discussion was a silver swing low of <strong>$56.50 on 4 December 2025</strong>. A working range of <strong>$56.50–$80.50</strong> was used for the initial price divisions, giving a total range of $24.</p>
+      <h3>2. Gann range divisions and levels</h3>
+      <p>The $24 range was divided into eight equal sections of $3. This produced the following reference levels:</p>
+      <div class="modal-update"><strong>$59.50 · $62.50 · $65.50 · $68.50 · $71.50 · $74.50 · $77.50</strong><p style="margin:6px 0 0">The discussion identified $62.50 and $68.50 as the strongest short-term reaction zones, with $74.50–$77.50 treated as a heavier resistance area within the working range.</p></div>
+      <h3>3. Gann angle assumptions</h3>
+      <p>For the initial daily-chart illustration, the angle rates were assumed as 1×1 = +$1 per day, 2×1 = +$2 per day and 1×2 = +$0.50 per day. These were working scale assumptions for the exercise, not calibrated or validated market constants.</p>
+      <h3>4. Time-cycle mapping</h3>
+      <p>Starting from the 4 December 2025 anchor, the model mapped forward time intervals of 30, 60, 90, 120, 180 and 360 days:</p>
+      <ul><li>30 days — 3 January 2026</li><li>60 days — 2 February 2026</li><li>90 days — 4 March 2026</li><li>120 days — 3 April 2026</li><li>180 days — 3 June 2026</li><li>360 days — 29 November 2026</li></ul>
+      <h3>5. Interpretation discussed</h3>
+      <p>The framework considered confluence between the horizontal range levels, projected Gann angles, time-cycle dates and Square-of-9 proximity. In the December discussion, $62.50 and $68.50 were highlighted as near-term reaction areas, while $74.50–$77.50 was viewed as a potential resistance band. These were hypotheses for chart observation, not confirmed support or resistance outcomes.</p>
+      <h3>Scope, validation and limitations</h3>
+      <p>This represents an exploratory, rule-based research framework and an initial daily-chart application. The original work did not establish a statistically validated forecasting edge or document a formal backtest. The angle rates and range were working assumptions, and the zones should not be presented as guaranteed targets or trading signals.</p>
+      <h3>Project updates</h3>
+      <div class="modal-update"><strong>Current portfolio record · Research framework documented</strong><p style="margin:6px 0 0">The initial anchor, range divisions, angle assumptions and time-cycle dates have been reconstructed from the December 2025 discussion. A dedicated repository, supporting charts, calculation workbook/code and any formal validation will be added later.</p></div>
+      <div class="modal-actions"><button class="btn secondary" type="button" disabled style="opacity:.65;cursor:not-allowed">GitHub repository coming soon</button><button class="btn secondary modal-dismiss" type="button">Back to portfolio</button></div>
+    </section>
+  </div>
 
   <div class="modal-backdrop" id="homeInsuranceModal" aria-hidden="true">
     <section class="project-modal" role="dialog" aria-modal="true" aria-labelledby="homeInsuranceTitle">
@@ -106,15 +134,17 @@
     const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
     menu.addEventListener('click',()=>links.classList.toggle('open'));
     links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
-    const projectCard=document.querySelector('[data-project="home-insurance"]');
-    const projectModal=document.getElementById('homeInsuranceModal');
-    const closeProjectModal=()=>{projectModal.classList.remove('open');projectModal.setAttribute('aria-hidden','true');document.body.style.overflow='';projectCard.focus();};
-    const openProjectModal=()=>{projectModal.classList.add('open');projectModal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';projectModal.querySelector('.modal-close').focus();};
-    projectCard.addEventListener('click',openProjectModal);
-    projectCard.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal();}});
-    projectModal.querySelectorAll('.modal-close,.modal-dismiss').forEach(button=>button.addEventListener('click',closeProjectModal));
-    projectModal.addEventListener('click',event=>{if(event.target===projectModal)closeProjectModal();});
-    document.addEventListener('keydown',event=>{if(event.key==='Escape'&&projectModal.classList.contains('open'))closeProjectModal();});
+    const projectCards=[...document.querySelectorAll('[data-project]')];
+    const closeProjectModal=modal=>{modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';modal._trigger?.focus();};
+    const openProjectModal=(card,modal)=>{modal._trigger=card;modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';modal.querySelector('.modal-close').focus();};
+    projectCards.forEach(card=>{
+      const modal=document.getElementById(card.dataset.project==='home-insurance'?'homeInsuranceModal':'gannForecastModal');
+      card.addEventListener('click',()=>openProjectModal(card,modal));
+      card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal(card,modal);}});
+      modal.querySelectorAll('.modal-close,.modal-dismiss').forEach(button=>button.addEventListener('click',()=>closeProjectModal(modal)));
+      modal.addEventListener('click',event=>{if(event.target===modal)closeProjectModal(modal);});
+      modal.addEventListener('keydown',event=>{if(event.key==='Escape')closeProjectModal(modal);});
+    });
   </script>
 </body>
 </html>
